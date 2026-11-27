@@ -1,0 +1,5 @@
+# Raw source assets and private WhatsApp exports (production optimized WebP/PNG/JPG assets live in img/)
+assets/
+*.zip
+.DS_Store
+Thumbs.db
